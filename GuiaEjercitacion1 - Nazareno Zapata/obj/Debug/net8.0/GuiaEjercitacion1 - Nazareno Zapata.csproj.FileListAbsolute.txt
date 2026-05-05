@@ -1,0 +1,14 @@
+C:\Users\Naza\source\repos\GuiaEjercitacion1 - Nazareno Zapata\GuiaEjercitacion1 - Nazareno Zapata\bin\Debug\net8.0\GuiaEjercitacion1 - Nazareno Zapata.exe
+C:\Users\Naza\source\repos\GuiaEjercitacion1 - Nazareno Zapata\GuiaEjercitacion1 - Nazareno Zapata\bin\Debug\net8.0\GuiaEjercitacion1 - Nazareno Zapata.deps.json
+C:\Users\Naza\source\repos\GuiaEjercitacion1 - Nazareno Zapata\GuiaEjercitacion1 - Nazareno Zapata\bin\Debug\net8.0\GuiaEjercitacion1 - Nazareno Zapata.runtimeconfig.json
+C:\Users\Naza\source\repos\GuiaEjercitacion1 - Nazareno Zapata\GuiaEjercitacion1 - Nazareno Zapata\bin\Debug\net8.0\GuiaEjercitacion1 - Nazareno Zapata.dll
+C:\Users\Naza\source\repos\GuiaEjercitacion1 - Nazareno Zapata\GuiaEjercitacion1 - Nazareno Zapata\bin\Debug\net8.0\GuiaEjercitacion1 - Nazareno Zapata.pdb
+C:\Users\Naza\source\repos\GuiaEjercitacion1 - Nazareno Zapata\GuiaEjercitacion1 - Nazareno Zapata\obj\Debug\net8.0\GuiaEjercitacion1 - Nazareno Zapata.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Naza\source\repos\GuiaEjercitacion1 - Nazareno Zapata\GuiaEjercitacion1 - Nazareno Zapata\obj\Debug\net8.0\GuiaEjercitacion1 - Nazareno Zapata.AssemblyInfoInputs.cache
+C:\Users\Naza\source\repos\GuiaEjercitacion1 - Nazareno Zapata\GuiaEjercitacion1 - Nazareno Zapata\obj\Debug\net8.0\GuiaEjercitacion1 - Nazareno Zapata.AssemblyInfo.cs
+C:\Users\Naza\source\repos\GuiaEjercitacion1 - Nazareno Zapata\GuiaEjercitacion1 - Nazareno Zapata\obj\Debug\net8.0\GuiaEjercitacion1 - Nazareno Zapata.csproj.CoreCompileInputs.cache
+C:\Users\Naza\source\repos\GuiaEjercitacion1 - Nazareno Zapata\GuiaEjercitacion1 - Nazareno Zapata\obj\Debug\net8.0\GuiaEjercitacion1 - Nazareno Zapata.dll
+C:\Users\Naza\source\repos\GuiaEjercitacion1 - Nazareno Zapata\GuiaEjercitacion1 - Nazareno Zapata\obj\Debug\net8.0\refint\GuiaEjercitacion1 - Nazareno Zapata.dll
+C:\Users\Naza\source\repos\GuiaEjercitacion1 - Nazareno Zapata\GuiaEjercitacion1 - Nazareno Zapata\obj\Debug\net8.0\GuiaEjercitacion1 - Nazareno Zapata.pdb
+C:\Users\Naza\source\repos\GuiaEjercitacion1 - Nazareno Zapata\GuiaEjercitacion1 - Nazareno Zapata\obj\Debug\net8.0\GuiaEjercitacion1 - Nazareno Zapata.genruntimeconfig.cache
+C:\Users\Naza\source\repos\GuiaEjercitacion1 - Nazareno Zapata\GuiaEjercitacion1 - Nazareno Zapata\obj\Debug\net8.0\ref\GuiaEjercitacion1 - Nazareno Zapata.dll

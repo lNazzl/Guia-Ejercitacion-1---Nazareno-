@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Naza\\source\\repos\\GuiaEjercitacion1 - Nazareno Zapata\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33CBD5EA-4083-4C63-AEB0-2D2EF1758BF4}|GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata.csproj|c:\\users\\naza\\source\\repos\\guiaejercitacion1 - nazareno zapata\\guiaejercitacion1 - nazareno zapata\\ejercicioe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33CBD5EA-4083-4C63-AEB0-2D2EF1758BF4}|GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata.csproj|solutionrelative:guiaejercitacion1 - nazareno zapata\\ejercicioe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33CBD5EA-4083-4C63-AEB0-2D2EF1758BF4}|GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata.csproj|c:\\users\\naza\\source\\repos\\guiaejercitacion1 - nazareno zapata\\guiaejercitacion1 - nazareno zapata\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33CBD5EA-4083-4C63-AEB0-2D2EF1758BF4}|GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata.csproj|solutionrelative:guiaejercitacion1 - nazareno zapata\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33CBD5EA-4083-4C63-AEB0-2D2EF1758BF4}|GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata.csproj|c:\\users\\naza\\source\\repos\\guiaejercitacion1 - nazareno zapata\\guiaejercitacion1 - nazareno zapata\\ejercicioa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33CBD5EA-4083-4C63-AEB0-2D2EF1758BF4}|GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata.csproj|solutionrelative:guiaejercitacion1 - nazareno zapata\\ejercicioa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33CBD5EA-4083-4C63-AEB0-2D2EF1758BF4}|GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata.csproj|c:\\users\\naza\\source\\repos\\guiaejercitacion1 - nazareno zapata\\guiaejercitacion1 - nazareno zapata\\ejerciciod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33CBD5EA-4083-4C63-AEB0-2D2EF1758BF4}|GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata.csproj|solutionrelative:guiaejercitacion1 - nazareno zapata\\ejerciciod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33CBD5EA-4083-4C63-AEB0-2D2EF1758BF4}|GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata.csproj|c:\\users\\naza\\source\\repos\\guiaejercitacion1 - nazareno zapata\\guiaejercitacion1 - nazareno zapata\\ejercicioc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33CBD5EA-4083-4C63-AEB0-2D2EF1758BF4}|GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata.csproj|solutionrelative:guiaejercitacion1 - nazareno zapata\\ejercicioc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33CBD5EA-4083-4C63-AEB0-2D2EF1758BF4}|GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata.csproj|c:\\users\\naza\\source\\repos\\guiaejercitacion1 - nazareno zapata\\guiaejercitacion1 - nazareno zapata\\ejerciciob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33CBD5EA-4083-4C63-AEB0-2D2EF1758BF4}|GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata.csproj|solutionrelative:guiaejercitacion1 - nazareno zapata\\ejerciciob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EjercicioD.cs",
+              "DocumentMoniker": "C:\\Users\\Naza\\source\\repos\\GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata\\EjercicioD.cs",
+              "RelativeDocumentMoniker": "GuiaEjercitacion1 - Nazareno Zapata\\EjercicioD.cs",
+              "ToolTip": "C:\\Users\\Naza\\source\\repos\\GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata\\EjercicioD.cs",
+              "RelativeToolTip": "GuiaEjercitacion1 - Nazareno Zapata\\EjercicioD.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAcwFQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T22:14:45.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EjercicioC.cs",
+              "DocumentMoniker": "C:\\Users\\Naza\\source\\repos\\GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata\\EjercicioC.cs",
+              "RelativeDocumentMoniker": "GuiaEjercitacion1 - Nazareno Zapata\\EjercicioC.cs",
+              "ToolTip": "C:\\Users\\Naza\\source\\repos\\GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata\\EjercicioC.cs",
+              "RelativeToolTip": "GuiaEjercitacion1 - Nazareno Zapata\\EjercicioC.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAQwAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T22:14:42.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EjercicioB.cs",
+              "DocumentMoniker": "C:\\Users\\Naza\\source\\repos\\GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata\\EjercicioB.cs",
+              "RelativeDocumentMoniker": "GuiaEjercitacion1 - Nazareno Zapata\\EjercicioB.cs",
+              "ToolTip": "C:\\Users\\Naza\\source\\repos\\GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata\\EjercicioB.cs",
+              "RelativeToolTip": "GuiaEjercitacion1 - Nazareno Zapata\\EjercicioB.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAFwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T22:14:13.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EjercicioE.cs",
+              "DocumentMoniker": "C:\\Users\\Naza\\source\\repos\\GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata\\EjercicioE.cs",
+              "RelativeDocumentMoniker": "GuiaEjercitacion1 - Nazareno Zapata\\EjercicioE.cs",
+              "ToolTip": "C:\\Users\\Naza\\source\\repos\\GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata\\EjercicioE.cs",
+              "RelativeToolTip": "GuiaEjercitacion1 - Nazareno Zapata\\EjercicioE.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAgwDkAAACCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T22:14:48.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EjercicioA.cs",
+              "DocumentMoniker": "C:\\Users\\Naza\\source\\repos\\GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata\\EjercicioA.cs",
+              "RelativeDocumentMoniker": "GuiaEjercitacion1 - Nazareno Zapata\\EjercicioA.cs",
+              "ToolTip": "C:\\Users\\Naza\\source\\repos\\GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata\\EjercicioA.cs",
+              "RelativeToolTip": "GuiaEjercitacion1 - Nazareno Zapata\\EjercicioA.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T22:13:43.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Naza\\source\\repos\\GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata\\Program.cs",
+              "RelativeDocumentMoniker": "GuiaEjercitacion1 - Nazareno Zapata\\Program.cs",
+              "ToolTip": "C:\\Users\\Naza\\source\\repos\\GuiaEjercitacion1 - Nazareno Zapata\\GuiaEjercitacion1 - Nazareno Zapata\\Program.cs",
+              "RelativeToolTip": "GuiaEjercitacion1 - Nazareno Zapata\\Program.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAwIQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T22:09:35.915Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
