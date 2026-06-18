@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Simulacro Parcial</title>
+    <link rel='stylesheet' href='https://code.jquery.com/ui/1.11.1/themes/smoothness/jquery-ui.css'>
+    <script src='https://code.jquery.com/jquery-1.12.4.js'></script>
+    <script src='https://code.jquery.com/ui/1.12.1/jquery-ui.js'></script>
+    <script>
+        const url = 'https://jsonplaceholder.typicode.com/photos'
+
+        window.onload = function () 
+        {
+            getObjects();
+
+        }
+
+        //PROMESAS//
+
+        function loadObjects() {
+            return new Promise(function (resolve, reject) {
+                var request = new XMLHttpRequest()
+                request.open('GET', url)
+                request.responseType = 'json'
+                request.onload = function () {
+                    if (request.status == 200) {
+                        resolve(request.response)
+                    } else {
+                        reject(Error(request.statusText))
+                    }
+                }
+                request.onerror = function () {
+                    reject(Error('Error: unexpected network error.'))
+                }
+                request.send()
+            })
+        }
+
+        function addObject(newImage) {
+            return new Promise((resolve,reject)=>{
+                var request = new XMLHttpRequest();
+                request.open("POST",url);
+                request.responseType = "json";
+                request.setRequestHeader("Content-Type","application/json");
+                request.onload = function () {
+                    if (request.status == 200) 
+                    {
+                        resolve(request.response)
+                    } 
+                    else 
+                    {
+                        reject(Error(request.statusText))
+                    }
+                }
+                request.send(
+                    JSON.stringify(image)
+                )
+            })
+        }
+
+        function removeObject(id) {
+            return new Promise((resolve,reject)=>{
+                var request = new XMLHttpRequest();
+                request.open("DELETE",url + "/" + id);
+                request.onload = function () {
+                    if (request.status == 200) 
+                    {
+                        resolve(request.response)
+                    } 
+                    else 
+                    {
+                        reject(Error(request.statusText))
+                    }
+                }
+                request.send()
+            })
+        }
+
+        function modifyObject(id) {
+            return new Promise((resolve,reject)=>{
+                var request = new XMLHttpRequest();
+                request.open("PATCH",url + "/" + id);
+                request.responseType = "json"
+                request.setRequestHeader("Content-Type","application/json")
+                request.onload = function () 
+                {
+                    if (request.status == 200) {
+                        resolve(request.response)
+                    } 
+                    else 
+                    {
+                        reject(Error(request.statusText))
+                    }
+                }
+                request.send(
+                    JSON.stringify(image)
+                )
+            })
+        }
+
+        //FUNCIONES QUE CONSUMEN LAS PROMESAS//
+
+        function getObjects() {
+            loadObjects().then(response => {
+                response.forEach(foto =>{
+                    addRow(foto);
+                });
+            }).catch(reason => {
+                console.error(reason)
+            })
+        }
+
+        function saveObject() 
+        {
+        let newImage = {
+            title: document.getElementById("altaTitle").value,
+            url: document.getElementById("altaUrl").value,
+            thumbnailUrl: document.getElementById("altaThumbnailUrl").value
+        };
+
+        }
+
+        function deleteObject(id, boton) 
+        {
+            if (confirm("Estas seguro?")) {
+                removeObject(id).then(() => {
+                let fila = boton.parentNode.parentNode;
+                fila.parentNode.removeChild(fila);
+                alert("Eliminado con éxito.");
+                })
+            .catch(error => console.error(error));
+            }
+        }
+
+        function updateObject() {
+            
+        }
+
+        //
+        function addRow(post)
+        {
+            let tbody = document.getElementById("tableImages");
+    
+            let fila = tbody.insertRow();
+    
+            fila.insertCell().innerHTML = post.id;        
+            fila.insertCell().innerHTML = post.title;      
+    
+            fila.insertCell().innerHTML = `<a href="${post.url}" target="_blank">Ver</a>`;
+    
+            fila.insertCell().innerHTML = `<img src="${post.thumbnailUrl}" alt="thumbnail" width="50">`;
+    
+            let celdaAction = fila.insertCell();
+            let postString = JSON.stringify(post);
+
+            celdaAction.innerHTML = `
+                <button onclick='mostarObjeto(${postString})'>Edit</button>
+                <button onclick="deleteObject(${post.id}, this)">Delete</button>
+            `;
+        }
+    </script>
+</head>
+
+<body>
+    <table style='border: 1px solid'>
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Title</th>
+                <th>Url</th>
+                <th>Thumbnail</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="tableImages">
+
+        </tbody>
+        <tfoot>
+            <tr">
+                <td>(Auto)</td>
+                <td><input type="text" id="altaTitle" placeholder="Title"></td>
+                <td><input type="text" id="altaUrl" placeholder="URL"></td>
+                <td><input type="text" id="altaThumbnailUrl" placeholder="URL Thumbnail"></td>
+                <td>
+                    <button onclick="saveObject()">ADD</button>
+                </td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <div id='popUp' style="overflow-x: hidden">
+        <table>
+            
+        </table>
+    </div>
+</body>
+
+</html>
